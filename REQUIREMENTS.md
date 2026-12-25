@@ -23,4 +23,7 @@
 
 ## How I checked Bob's work
 
-- Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
+- I checked the code change in tools.py file where tools can now only use the verified customer's own account. And now also 10% above discount is sent to human approval to sales manager.
+- Then only links with ibm.com are sent rest is rejected.
+- There is a sales only gate that will turn away any off-topic. 
+- Bob built an leader_reader.py file where a model with no tools checks the data from contact-sales form first.
